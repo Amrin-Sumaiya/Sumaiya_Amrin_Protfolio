@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+*{
+  
+  font-family: 'Saira', sans-serif;
+}
+
+:root {
+  --bg-color: #2f3e5a;        /* Deep Navy */
+  --text-color: #fafbff;      /* Soft White */
+  --accent-color: #38bdf8;    /* Sky Blue */
+  --caret-color: #38bdf8;
+}
+
+
+
+
+/* Typewriter Effect */
+.typewriter {
+
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid var(--caret-color);
+  width: 0;
+  animation:
+    typing 3.5s steps(10, end) forwards,
+    blink-caret 0.75s step-end infinite;
+}
+
+/* Typing Animation */
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+/* Blinking Cursor */
+@keyframes blink-caret {
+  0%, 100% {
+    border-color: transparent;
+  }
+  50% {
+    border-color: var(--caret-color);
+  }
+}
