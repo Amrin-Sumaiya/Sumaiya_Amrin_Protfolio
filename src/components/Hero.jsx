@@ -34,13 +34,15 @@ const Hero = () => {
           {/* Buttons */}
 <div className="flex gap-4 mt-6">
   {/* Primary Button */}
-  <a
-    href="#projects"
-    className="inline-flex items-center justify-center h-12 px-8  rounded-full font-semibold text-green-900 bg-green-300/20 backdrop-blur-md
- shadow-inner  hover:bg-green-900 hover:text-green-100 transition-all duration-300 whitespace-nowrap border border-green-800"
-  >
-    Explore Projects
-  </a>
+<a
+  href="/AMRIN_CV(Resume).pdf"
+  download
+  className="inline-flex items-center justify-center h-12 px-8 rounded-full font-semibold text-green-900 bg-green-300/20 backdrop-blur-md
+  shadow-inner hover:bg-green-900 hover:text-green-100 transition-all duration-300 whitespace-nowrap border border-green-800"
+>
+  Download CV / Resume
+</a>
+
 
   {/* Secondary Button */}
   <a
