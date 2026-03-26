@@ -141,12 +141,14 @@ description: `1. CRUD function in students, teachers...
 
 export const workData = [
   {
-    role: "Frontend Developer",
+    role: "Mern Stack Developer (Intern)",
     company: "Suffix IT Ltd.",
-    duration: "2023, october - 2025, March",
+    duration: "2024, october - 2025, November",
     description:
       "Leading frontend development for enterprise clients, implementing modern frameworks, and mentoring junior developers.",
     
   }
 
 ];
+
+

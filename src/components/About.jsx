@@ -1,5 +1,6 @@
 import React from 'react'
 import { aboutInfo, assets } from '../assets/assets'
+// eslint-disable-next-line no-unused-vars
 import { motion } from 'framer-motion'
 
 const About = () => {
@@ -57,7 +58,7 @@ const About = () => {
 
               <p className="text-black mb-6 text-sm sm:text-base leading-relaxed">
                 Hello! I’m Sumaiya Amrin, a Computer Science and Engineering graduate from
-                Daffodil International University with a GPA of 3.09. During my academic
+                Daffodil International University with a GPA of 3.02. During my academic
                 journey, I developed a strong foundation in software development and
                 successfully completed my thesis on a MERN Stack-based School Management System.
               </p>
