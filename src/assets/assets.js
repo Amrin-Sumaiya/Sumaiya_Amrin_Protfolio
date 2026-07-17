@@ -1,10 +1,11 @@
 import {
   FaLightbulb, FaPaintBrush, FaCode, FaReact, FaServer, FaMobileAlt,
   FaTools, FaNodeJs, FaStripe, FaVuejs, FaFire,
-  FaDatabase, FaCloud, FaRobot
+  FaDatabase, FaCloud, FaRobot, FaWordpress, FaUsers, FaGraduationCap, FaSearch
 } from 'react-icons/fa';
 
-import profileImg from '../assets/amrin.jpg';
+import firstProfileImg from '../assets/amrin.jpg';
+import profileImg from '../assets/amrin3.jpg';
 import profileImg1 from '../assets/profile.jpg'
 import projectImg1 from '../assets/school.png';
 import projectImg2 from '../assets/ecom.png';
@@ -17,6 +18,7 @@ import projectImg5 from '../assets/weather.png';
 
 export const assets = {
   profileImg,
+  firstProfileImg,
   profileImg1,
   projectImg1,
   projectImg2,
@@ -45,7 +47,22 @@ export const aboutInfo = [
       title: 'Clean Code',
       description: 'I write maintainable, efficient code following best practices and modern patterns.',
       color: 'text-blue'
-    }
+    },
+{
+  icon: FaUsers,
+  title: 'Team Player',
+  description: 'I enjoy collaborating with others, sharing ideas, and contributing to projects in a positive and productive environment.'
+},
+{
+  icon: FaGraduationCap,
+  title: 'Fast Learner',
+  description: 'I quickly adapt to new technologies and enjoy exploring modern tools and frameworks to enhance my skills.'
+},
+{
+  icon: FaSearch,
+  title: 'Detail Oriented',
+  description: 'I pay close attention to design consistency, code quality, and user experience to deliver polished web applications.'
+}
   ];
 
 
@@ -76,6 +93,19 @@ export const skills = [
     description: 'Deploying and managing applications in cloud environments.',
     tags: ['AWS', 'Docker', 'Kubernetes', 'CI/CD']
   },
+  {
+  title: 'WordPress & Customization',
+  icon: FaWordpress,
+  description: 'Creating and customizing WordPress websites with Elementor, custom coding, and SEO optimization.',
+  tags: [
+    'WordPress',
+    'Elementor',
+    'Custom CSS',
+    'JavaScript',
+    'HTML5',
+    'SEO'
+  ]
+},
   {
     title: 'Tools & Technologies',
     icon: FaTools,
@@ -147,7 +177,21 @@ export const workData = [
     description:
       "Leading frontend development for enterprise clients, implementing modern frameworks, and mentoring junior developers.",
     
-  }
+  }, 
+{
+  role: "Full Stack Developer",
+  company: "IGL Web Ltd.",
+  duration: "2026, January - April",
+  description:
+    "Developed and maintained full-stack company SaaS projects using React, Next.js, TypeScript, Node.js, Express.js, MySQL, and Postman. Designed responsive user interfaces, implemented REST APIs, and optimized application performance."
+},
+{
+  role: "Web Developer",
+  company: "Dokmi Digital Marketing Agency",
+  duration: "2026, June - Present",
+  description:
+    "Developing and maintaining WordPress websites using Elementor, PHP, HTML, CSS, and JavaScript. Creating responsive, user-friendly websites, customizing themes and layouts, implementing SEO best practices, and collaborating with the team to deliver high-quality digital solutions for clients."
+}
 
 ];
 

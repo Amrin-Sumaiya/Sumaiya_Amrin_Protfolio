@@ -1,6 +1,7 @@
 import React from 'react'
 import { motion } from 'framer-motion'
 import { assets } from '../assets/assets'
+import { TypeAnimation } from "react-type-animation";
 
 const Hero = () => {
   return (
@@ -20,9 +21,16 @@ const Hero = () => {
             Hi, I'm <span className="text-green-800">Sumaiya Amrin</span>
           </h1>
 
-          <h2 className="text-xl sm:text-2xl lg:text-3xl text-yellow-900 font-bold mb-4 typewriter">
-            MERN Stack Developer
-          </h2>
+<TypeAnimation
+  sequence={[
+    "Full-Stack Web Developer | MERN | WordPress | Elementor",
+    2000,
+  ]}
+  wrapper="h2"
+  speed={50}
+  repeat={Infinity}
+  className="text-sm sm:text-xl lg:text-2xl text-yellow-900 font-bold mb-4"
+/>
 
           <p className="text-black text-base sm:text-lg lg:text-xl font-sans leading-relaxed">
             I am a passionate frontend-focused developer with experience in the
@@ -65,7 +73,7 @@ const Hero = () => {
 
             {/* Profile Image */}
             <motion.img
-              src={assets.profileImg}
+              src={assets.firstProfileImg}
               alt="Sumaiya Amrin"
               className="relative z-10 w-full h-full object-cover rounded-full border-4 border-white shadow-lg"
               animate={{ y: [0, -20, 0] }}
