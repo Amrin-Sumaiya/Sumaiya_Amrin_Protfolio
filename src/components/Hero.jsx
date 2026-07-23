@@ -43,7 +43,7 @@ const Hero = () => {
           <div className="flex flex-col sm:flex-row gap-4 mt-6 justify-center md:justify-start">
             {/* Download CV */}
             <a
-              href="/AMRIN_CV(Resume).pdf"
+              href="/Sumaiya_Amrin(CV).pdf"
               download
               className="inline-flex items-center justify-center h-11 sm:h-12 px-6 sm:px-8 rounded-full font-semibold text-green-900
               bg-green-300/20 backdrop-blur-md shadow-inner hover:bg-green-900 hover:text-green-100
