@@ -2,6 +2,7 @@ import React from 'react'
 import { motion } from 'framer-motion'
 import { assets } from '../assets/assets'
 import { TypeAnimation } from "react-type-animation";
+import cv from '../assets/Sum@iya Amrin.pdf';
 
 const Hero = () => {
   return (
@@ -42,15 +43,15 @@ const Hero = () => {
           {/* Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 mt-6 justify-center md:justify-start">
             {/* Download CV */}
-            <a
-              href="/Sum@iya Amrin.pdf"
-              download
-              className="inline-flex items-center justify-center h-11 sm:h-12 px-6 sm:px-8 rounded-full font-semibold text-green-900
-              bg-green-300/20 backdrop-blur-md shadow-inner hover:bg-green-900 hover:text-green-100
-              transition-all duration-300 border border-green-800"
-            >
-              Download CV / Resume
-            </a>
+<a 
+  href={cv}
+  download="Sumaiya-Amrin-CV.pdf"
+  className="inline-flex items-center justify-center h-11 sm:h-12 px-6 sm:px-8 rounded-full font-semibold text-green-900 
+  bg-green-300/20 backdrop-blur-md shadow-inner hover:bg-green-900 hover:text-green-100 
+  transition-all duration-300 border border-green-800"
+>
+  Download CV / Resume
+</a>
 
             {/* Contact Button */}
             <a
