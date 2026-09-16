@@ -12,6 +12,7 @@ import projectImg2 from '../assets/ecom.png';
 import projectImg3 from '../assets/petcare.png';
 import projectImg4 from '../assets/employee.png';
 import projectImg5 from '../assets/weather.png';
+import projectImg6 from '../assets/job.png';
 
 
 
@@ -117,6 +118,17 @@ export const skills = [
 
 
 export const projects = [
+
+  {
+  title: "Job Portal Platform",
+  description:
+    "A full-stack job portal connecting Admin, Company and job seekers with job listings, applications, authentication, and user management.",
+  image: projectImg6,
+  tech: ["React", "Node.js", "Express.js", "MySQL"],
+  icons: [FaReact, FaNodeJs, FaDatabase],
+  demo: "https://drive.google.com/file/d/1Kn-AoWol9MNE-LjJHgEU-wZdhgWlA2PC/view?usp=drive_link",
+  code: "https://github.com/Amrin-Sumaiya/RootCompnay.git",
+},
   {
     title: "School Management System \n(MERN Stack)",
 description: `1. CRUD function in students, teachers...
