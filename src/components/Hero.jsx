@@ -1,8 +1,9 @@
 import React from 'react'
+// eslint-disable-next-line no-unused-vars
 import { motion } from 'framer-motion'
 import { assets } from '../assets/assets'
 import { TypeAnimation } from "react-type-animation";
-import cv from '../assets/Sum@iya Amrin.pdf';
+import cv from '../assets/Sumaiya_Amrin_.pdf';
 
 const Hero = () => {
   return (
