@@ -202,7 +202,7 @@ export const workData = [
   company: "Dokmi Software Company",
   duration: "2026, June - Present",
   description:
-    "Developing and maintaining WordPress websites using Elementor, PHP, HTML, CSS, and JavaScript. Creating responsive, user-friendly websites, customizing themes and layouts, implementing SEO best practices, and collaborating with the team to deliver high-quality digital solutions for clients."
+    "Developing and maintaining , Creating responsive, user-friendly websites, customizing themes and layouts, implementing SEO best practices, and collaborating with the team to deliver high-quality digital solutions for clients."
 }
 
 ];
