@@ -200,10 +200,17 @@ export const workData = [
 {
   role: "Web Developer",
   company: "Dokmi Software Company",
-  duration: "2026, June - Present",
+  duration: "2026, June - October",
   description:
     "Developing and maintaining , Creating responsive, user-friendly websites, customizing themes and layouts, implementing SEO best practices, and collaborating with the team to deliver high-quality digital solutions for clients."
-}
+},
+{
+  role: "Full Stack Developer",
+  company: "OSES IT.",
+  duration: "2026, November - Present",
+  description:
+    "Developed and maintained full-stack company SaaS,CRM,ERP,HRM projects using React, Next.js, TypeScript, Node.js, Express.js, SQLlite. Designed responsive user interfaces, implemented REST APIs, and optimized application performance."
+},
 
 ];
 
